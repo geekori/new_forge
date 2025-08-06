@@ -1,0 +1,34 @@
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# Test binary, build artifacts
+*.test
+/build
+/bin
+/pkg
+/vendor
+
+# Dependency directories
+# Godep, glide, and other tools that vendoring mechanisms
+Godeps/
+vendor/
+
+# Go
+#
+# IDE-specific
+.idea/
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Local config files
+config.local.yaml
+.env

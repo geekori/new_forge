@@ -1,0 +1,3 @@
+Project notes:
+- Refactor driver interface in Q3
+- Add support for WebP format
